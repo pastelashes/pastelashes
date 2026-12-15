@@ -1,4 +1,10 @@
 <div align="center">
+  
+<!-- TOP BANNER -->
+<p>
+  <img src="https://github.com/pastelashes/pastelashes/blob/8c7010c06827b018990d9254cbb036573370cfec/Untitled469_20261215175514.png" width="640" alt="Banner" />
+</p>
+<br />
 
 <!-- ROW 1: Picture 1 | "reminiscence" | Picture 2 -->
 <p>
