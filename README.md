@@ -22,14 +22,6 @@
   <img src="heart.svg" width="220" height="32" />
 </p>
 
-<div align="center">
-  
-<!-- MID LENGTH BANNER -->
-<p>
-  <img src="https://github.com/pastelashes/pastelashes/blob/8c7010c06827b018990d9254cbb036573370cfec/Untitled469_20261215175514.png" width="640" alt="Banner" />
-</p>
-<br />
-
 <!-- BIO IMAGE (Centered below everything) -->
 <br />
 <p>
