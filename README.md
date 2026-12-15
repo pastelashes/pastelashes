@@ -1,4 +1,25 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Rubik+Spray+Paint&size=90&pause=1000&color=9C95AE&center=true&vCenter=true&width=2000&height=200&lines=v+tvoikh+glazakh%2C+kusochek+neba." alt="Typing SVG" /></a>
-<p align="center">
-  <img src="Untitled429_20261029054910.png" width="700" />
+<div align="center">
+
+<!-- ROW 1: Picture 1 | "reminiscence" | Picture 2 -->
+<p>
+  <img src="https://github.com/pastelashes/pastelashes/blob/a79e2072056b496e3387a964cba6f5b6619d5e26/Untitled465_20261215134042.png" width="220" height="220" />
+  <img src="text1.svg" width="220" height="220" />
+  <img src="https://github.com/pastelashes/pastelashes/blob/6538835eeec41d8e19862df828e528efd2f283ad/Untitled465_20261215134021.png" width="220" height="220" />
+  <br />
+  <img src="heart.svg" width="220" height="32" />
+  <img src="heart.svg" width="220" height="32" />
+  <img src="heart.svg" width="220" height="32" />
 </p>
+
+<!-- ROW 2: Empty | Picture 3 | "exhilaration" -->
+<p>
+  <img src="blank.svg" width="220" height="220" />
+  <img src="https://github.com/pastelashes/pastelashes/blob/6538835eeec41d8e19862df828e528efd2f283ad/Untitled465_20261215134336.png" width="220" height="220" />
+  <img src="text2.svg" width="220" height="220" />
+  <br />
+  <img src="heart.svg" width="220" height="32" />
+  <img src="heart.svg" width="220" height="32" />
+  <img src="heart.svg" width="220" height="32" />
+</p>
+
+</div>
