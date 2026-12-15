@@ -22,4 +22,10 @@
   <img src="heart.svg" width="220" height="32" />
 </p>
 
+<!-- BIO IMAGE (Centered below everything) -->
+<br />
+<p>
+  <img src="https://github.com/pastelashes/pastelashes/blob/2bec99726f03489a1df9fad3cf55070136b1df71/Untitled467_20261215165104.png" width="660" alt="Bio" />
+</p>
+
 </div>
