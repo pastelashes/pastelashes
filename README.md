@@ -1,4 +1,13 @@
 <div align="center">
+<!-- TOP NAVIGATION LINKS -->
+<p>
+  <a href="https://kittybunny.straw.page/">his</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://xalvaoss.atabook.org/">新book</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://heyzine.com/flip-book/360b44e372.html">him</a>
+</p>
+<br />
   
 <!-- ROW 1: Picture 1 | "reminiscence" | Picture 2 -->
 <p>
